@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+       <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/all.css">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css">
+         <title>shopping cart</title>
+
+        </head>
+    <body>
+
+        <header>
+        <div class="container">
+             <div class="header-content">
+
+              <a href="index.html" class="brand">Shopping cart</a>
+               
+              <nav>
+                <ul id="link">
+                    <li><a href="login.html">Sign In</a></li>
+                    <li><a href="register.html">Sign Up</a></li>
+
+                </ul>
+
+                <ul id="user-info">
+                    <li><a href="#" id="user"></a></li>
+                    <li class="shopping-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge"></span>
+
+                        <div class="carts-product">
+                            <div></div>
+                            <a href="cartproducts.html">View All Products</a>
+                        </div>  <!-- //carts-product -->
+                    </li>
+                    <li><a href="#" id="logout">Logut</a></li>
+                </ul>
+                 
+              </nav>
+
+             </div>       <!-- //header-content -->
+        </div>      <!-- //container --> 
+
+    </header>
+<!-- //////////////////////////////////////////////////////////////////////////////////// -->
+     
+<div class="ss-i">
+    <input id="search-input" type="text" placeholder="search...">
+    <button class="bt-search">Search</button>
+</div>
+
+    <section class="home">
+       <div class="container">
+         <div class="products">
+            <div class="product-item">
+
+                <img class="product-item-image" src="download (2).jpg" alt="">
+                <div class="product-item-desc">
+                    <p class="bw"><strong> Wristwatch</strong></p>
+                    <p class="price">price: $400</p>
+                </div>           <!-- product-item-desc --> 
+
+                 <div class="product-item-actions">
+                    <button class="add-to-cart">Add to cart</button>
+                 </div>    <!-- product-item-action --> 
+
+            </div>            <!-- product-item -->     
+
+         </div>               <!-- products --> 
+       </div>            <!-- container --> 
+    </section>        <!-- //home --> 
+
+<script src="javascript/carts.js"></script>
+<script src="javascript/script.js"></script>
+<script src="javascript/project.js"></script>
+
+    </body>
+
+</html>
